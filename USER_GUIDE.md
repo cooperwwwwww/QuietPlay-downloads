@@ -2,7 +2,7 @@
 
 [QuietPlay](README.md) | [FAQ](FAQ.md) | [Downloads](https://github.com/cooperwwwwww/QuietPlay-downloads/releases)
 
-This guide is for **QuietPlay 2.2.32** on Windows. Sections marked in development
+This guide is for **QuietPlay 2.2.33** on Windows. Sections marked in development
 describe upcoming features, not the current download.
 
 ## Jump to a Topic
@@ -258,6 +258,23 @@ For one song, right-click it and choose **Listening stats**: plays, time
 listened, first and last play, plays by month, songs you often play it after,
 and songs that go well with it.
 
+### QuietPlay Wrapped
+
+From 2.2.33, every **December** QuietPlay makes your year in music, like Spotify Wrapped. Open
+**Wrapped** in the sidebar, the banner on Home, or the button on **Your listening**. The rest of the
+year it's hidden.
+
+- It plays as full-screen stories. Click the right side for the next slide and the left side to go
+  back (or use the arrow keys); hold or press **Space** to pause; **Esc** closes it.
+- Guess your minutes, your #1 artist and your most played song before each reveal.
+- See your top genres, artists and songs (click a song to play it), a song for every season, your
+  biggest month and day, your **listening age** (how old your taste sounds, from the release years of
+  what you play) and your **listening personality**.
+- At the end, save your top songs as a playlist or shuffle them.
+
+Wrapped is made on your PC from what you played since January 1. Only the release years of your top
+songs are looked up online, when your files don't have them.
+
 ## Playlists
 
 - Create playlists with **New playlist** or by right-clicking songs.
@@ -440,7 +457,7 @@ Showing a song title doesn't grant permission to broadcast the recording.
 ### Overlay Customization (Unreleased)
 
 The following controls are implemented in the development build and are **not
-in the current 2.2.32 installer**. The existing download still has the basic
+in the current 2.2.33 installer**. The existing download still has the basic
 overlay options in Streaming settings.
 
 Open **Settings → Streaming → Overlay appearance** in the upcoming build:
@@ -525,18 +542,18 @@ Backups are retained for the two most recent update transactions.
 The release signature is separate from Windows Authenticode; QuietPlay is still
 not Windows code-signed, and Windows security warnings and blocks still apply.
 
-### Updating to 2.2.32
+### Updating to 2.2.33
 
-Use the update screen above. From **2.2.28 to 2.2.31** the download is about **8.2 MB**, from **2.2.24 to 2.2.27** about **25.2 MB**,
+Use the update screen above. From **2.2.28 to 2.2.32** the download is about **8.2 MB**, from **2.2.24 to 2.2.27** about **25.2 MB**,
 and from **2.2.2 to 2.2.23** about **40.4 MB**.
 A bar shows the check, the download, verification and, in the updater window, each file as it is installed. It reuses the unchanged runtime
 files, so no full installer is needed for a healthy installation.
 
 ### First Upgrade From an Older Version
 
-- **2.2.0:** download the official **2.2.32 Windows Setup** and run it over the
+- **2.2.0:** download the official **2.2.33 Windows Setup** and run it over the
   existing installation once. Do not uninstall first. This enables file updates.
-- **2.2.1:** download **QuietPlayUpdater.exe** from the official **2.2.32 release**,
+- **2.2.1:** download **QuietPlayUpdater.exe** from the official **2.2.33 release**,
   run it, choose **Download changed files**, then **Update and restart**. This
   transfers about 40 MB instead of the full setup. Full setup is also available.
 

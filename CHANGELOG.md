@@ -2,7 +2,7 @@
 
 ## Unreleased - OBS Customization
 
-These features are not included in 2.2.32.
+These features are not included in 2.2.33.
 
 ### OBS Overlay Appearance
 
@@ -17,6 +17,17 @@ These features are not included in 2.2.32.
 - A sandboxed preview using the actual OBS renderer, even when the overlay
   server is off. Small browser sources scale the complete card instead of
   clipping its text. Existing saved colors and visibility choices are preserved.
+
+## 2.2.33 - QuietPlay Wrapped
+
+Released December 9, 2026 for Windows 10/11 (64-bit).
+
+- QuietPlay Wrapped, shown only in December: full-screen stories of your year with guessing games
+  (minutes, #1 artist, top song), top genres, artists and songs, a song for every season, biggest month
+  and day, listening age, listening personality and a summary card that saves your top songs as a
+  playlist. Made on your PC; only release years of top songs are looked up online when files lack them.
+- Signed changed-file packages support direct upgrades from 2.2.1 to 2.2.4,
+  2.2.7 to 2.2.9, and 2.2.11 to 2.2.32.
 
 ## 2.2.32 - Playlist Folders
 

@@ -1,3 +1,21 @@
+# QuietPlay 2.2.33
+
+QuietPlay 2.2.33 brings **QuietPlay Wrapped**: your year in music, every December.
+
+- **Your year as stories:** open **Wrapped** in the sidebar, the banner on Home or the button on **Your listening**. Full-screen slides show your minutes, top genres, artists and songs, a song for every season, your biggest month and day, and the song you couldn't stop replaying. Click the sides or use the arrow keys to move; hold or press **Space** to pause.
+- **Play along:** guess your minutes, your #1 artist and your most played song before each reveal.
+- **Listening age and personality:** find out how old your taste sounds (from the release years of what you play) and what kind of listener you are.
+- **Keep it:** save your top songs as a playlist, or shuffle them, from the summary card.
+- **Private:** Wrapped is made on your PC from what you played since January 1. Only the release years of your top songs are looked up online, when your files don't have them. It shows up only in December.
+
+**Already on 2.2.16 to 2.2.32:** the **Update now** notice above the player does it in one click, or open **Settings → Updates → Check for updates** (about **8.2 MB** from 2.2.28 to 2.2.32, **25.2 MB** from 2.2.24 to 2.2.27, **40.4 MB** from 2.2.16 to 2.2.23). **On 2.2.7 to 2.2.15:** the same steps (about **40.4 MB**). **On 2.2.2, 2.2.3 or 2.2.4:** the same steps, with **Download changed files** (about **40.4 MB**). Your music, library, playlists and settings stay in place.
+
+**On 2.2.1:** run `QuietPlayUpdater.exe` from this release for a direct changed-file upgrade of about **40.5 MB**. **On 2.2.0:** install `QuietPlay-2.2.33-Windows-Setup.exe` once over the existing app to enable file updates. Full setup is available for new PCs and repairs.
+
+Catalog data comes from Deezer's public catalog and Apple's iTunes Search; more search results come from Audius and Bandcamp; artist bios come from Wikipedia (CC BY-SA) and link to their article. Windows 10/11, 64-bit. Official release manifests are signed and every changed file's SHA-256 is checked. QuietPlay is still not Windows Authenticode-signed, so Windows may show a SmartScreen warning; see the [Windows security guide](https://github.com/cooperwwwwww/QuietPlay-downloads/blob/main/FAQ.md#windows-protected-your-pc). Verify downloads with `SHA256SUMS.txt`. Only download music you have permission to save. The OBS appearance editor remains unreleased.
+
+---
+
 # QuietPlay 2.2.32
 
 QuietPlay 2.2.32 adds playlist folders, as requested in [issue #3](https://github.com/cooperwwwwww/QuietPlay-downloads/issues/3).
