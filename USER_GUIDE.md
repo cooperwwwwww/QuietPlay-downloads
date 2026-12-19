@@ -2,7 +2,7 @@
 
 [QuietPlay](README.md) | [FAQ](FAQ.md) | [Downloads](https://github.com/cooperwwwwww/QuietPlay-downloads/releases)
 
-This guide is for **QuietPlay 2.2.34** on Windows. Sections marked in development
+This guide is for **QuietPlay 2.2.35** on Windows. Sections marked in development
 describe upcoming features, not the current download.
 
 ## Jump to a Topic
@@ -258,6 +258,25 @@ For one song, right-click it and choose **Listening stats**: plays, time
 listened, first and last play, plays by month, songs you often play it after,
 and songs that go well with it.
 
+### Find a song by voice
+
+From 2.2.35, the waveform button at the right of the search bar finds a song from a line you say or sing.
+
+1. Press the button, then **Say or sing the words** (or tap the big circle). Your music pauses while it listens.
+2. Say or sing a line from the song, clearly and close to the microphone. It stops by itself when you finish.
+3. Pick the song from the list. Songs you own play at once; **Find online** opens the song in online search.
+
+If it mishears you, correct the words in the box and press **Search**; you can also just type a few words. Windows'
+built-in speech recognition does the listening on your PC, so it needs a Windows speech language installed, and it
+understands spoken words much better than real singing or a noisy room.
+
+**Hum it (beta)** matches a tune you hum against the songs in your library only (no free service recognises humming).
+Tick **Hum (beta)** once so QuietPlay can learn your songs' melodies in the background, then hum about 8 seconds of
+the tune on "la" or "da". It works best on songs with a clear lead melody.
+
+Your voice is recorded only while it listens, stays in memory and is never saved or uploaded. Only the recognised
+words are sent to the song search.
+
 ### Music through mic
 
 From 2.2.34, **Music through mic** in the sidebar sends your music into a virtual microphone, mixed with your real
@@ -481,7 +500,7 @@ Showing a song title doesn't grant permission to broadcast the recording.
 ### Overlay Customization (Unreleased)
 
 The following controls are implemented in the development build and are **not
-in the current 2.2.34 installer**. The existing download still has the basic
+in the current 2.2.35 installer**. The existing download still has the basic
 overlay options in Streaming settings.
 
 Open **Settings → Streaming → Overlay appearance** in the upcoming build:
@@ -566,18 +585,18 @@ Backups are retained for the two most recent update transactions.
 The release signature is separate from Windows Authenticode; QuietPlay is still
 not Windows code-signed, and Windows security warnings and blocks still apply.
 
-### Updating to 2.2.34
+### Updating to 2.2.35
 
-Use the update screen above. From **2.2.24 to 2.2.33** the download is about **25.3 MB**, from **2.2.24 to 2.2.27** about **25.2 MB**,
+Use the update screen above. From **2.2.34** the download is about **8.3 MB** (about **25.3 MB** from 2.2.24 to 2.2.33), from **2.2.24 to 2.2.27** about **25.2 MB**,
 and from **2.2.2 to 2.2.23** about **40.4 MB**.
 A bar shows the check, the download, verification and, in the updater window, each file as it is installed. It reuses the unchanged runtime
 files, so no full installer is needed for a healthy installation.
 
 ### First Upgrade From an Older Version
 
-- **2.2.0:** download the official **2.2.34 Windows Setup** and run it over the
+- **2.2.0:** download the official **2.2.35 Windows Setup** and run it over the
   existing installation once. Do not uninstall first. This enables file updates.
-- **2.2.1:** download **QuietPlayUpdater.exe** from the official **2.2.34 release**,
+- **2.2.1:** download **QuietPlayUpdater.exe** from the official **2.2.35 release**,
   run it, choose **Download changed files**, then **Update and restart**. This
   transfers about 40 MB instead of the full setup. Full setup is also available.
 

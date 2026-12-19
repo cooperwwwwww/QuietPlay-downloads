@@ -1,3 +1,21 @@
+# QuietPlay 2.2.35
+
+QuietPlay 2.2.35 can find a song from a line you say or sing, uses less CPU, and looks tidier.
+
+- **Find a song by voice:** press the waveform button in the search bar, then say or sing a line from the song. Windows turns your words into text on your PC and QuietPlay searches for the song; you can also type or correct the words. It works best when the line is said clearly, close to the microphone, in a quiet room. Songs you own play at once; others open in online search.
+- **Hum it (beta):** no free service recognises humming, so QuietPlay matches your hum against the songs in **your library**. Tick **Hum (beta)** once so it can learn their melodies in the background (about a second per song; it waits while you play a game). It works best on songs with a clear lead melody and will miss on busy tracks.
+- **Private:** your voice is recorded only while it listens, stays in memory on your PC and is never saved or uploaded. Only the recognised words are sent to the song search (Apple's iTunes Search).
+- **Less CPU:** the window rests while it is minimized or hidden; the visualizer is only analysed and drawn while it is on screen; small animations no longer make the window redraw constantly.
+- **Tidier look:** Add music and Gaming mode share one row so more playlists fit, the sidebar fits short windows and the collapsed view, the Music through mic page matches the rest of the app, icons have one weight and the page you are on gets a filled icon, and keyboard focus is easier to see.
+
+**Already on 2.2.16 to 2.2.34:** the **Update now** notice above the player does it in one click, or open **Settings → Updates → Check for updates** (about **8.3 MB** from 2.2.34, **25.3 MB** from 2.2.24 to 2.2.33, **40.5 MB** from 2.2.16 to 2.2.23). **On 2.2.7 to 2.2.15:** the same steps (about **40.5 MB**). **On 2.2.2, 2.2.3 or 2.2.4:** the same steps, with **Download changed files** (about **40.5 MB**). Your music, library, playlists and settings stay in place.
+
+**On 2.2.1:** run `QuietPlayUpdater.exe` from this release for a direct changed-file upgrade. **On 2.2.0:** install `QuietPlay-2.2.35-Windows-Setup.exe` once over the existing app to enable file updates. Full setup is available for new PCs and repairs.
+
+Catalog data comes from Deezer's public catalog and Apple's iTunes Search; more search results come from Audius and Bandcamp; artist bios come from Wikipedia (CC BY-SA) and link to their article. Windows 10/11, 64-bit. Official release manifests are signed and every changed file's SHA-256 is checked. QuietPlay is still not Windows Authenticode-signed, so Windows may show a SmartScreen warning; see the [Windows security guide](https://github.com/cooperwwwwww/QuietPlay-downloads/blob/main/FAQ.md#windows-protected-your-pc). Verify downloads with `SHA256SUMS.txt`. Only download music you have permission to save. The OBS appearance editor remains unreleased. Speech recognition uses the recogniser built into Windows and needs a Windows speech language to be installed.
+
+---
+
 # QuietPlay 2.2.34
 
 QuietPlay 2.2.34 fixes the wrong song playing, adds Music through mic and a real Gaming mode, and makes your music sound better.

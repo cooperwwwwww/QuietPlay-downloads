@@ -2,7 +2,7 @@
 
 ## Unreleased - OBS Customization
 
-These features are not included in 2.2.34.
+These features are not included in 2.2.35.
 
 ### OBS Overlay Appearance
 
@@ -17,6 +17,19 @@ These features are not included in 2.2.34.
 - A sandboxed preview using the actual OBS renderer, even when the overlay
   server is off. Small browser sources scale the complete card instead of
   clipping its text. Existing saved colors and visibility choices are preserved.
+
+## 2.2.35 - Find a Song by Voice
+
+Released December 19, 2026 for Windows 10/11 (64-bit).
+
+- Find a song by voice: say or sing a line (offline Windows speech recognition, then a lyric search through iTunes
+  Search), or type the words. Hum it (beta) matches a hum against melodies of songs in your library (opt-in index).
+- Less CPU: the window rests while minimized or hidden; visualizer frames are only analysed, sent and drawn while a
+  visualizer is on screen; equalizer bars animate on the compositor; the Home grid pass runs only when a grid changes.
+- UI: sidebar foot on one row, short-window and collapsed-sidebar fixes, Music through mic page polish, visible
+  keyboard focus, one icon weight with a filled icon for the current page.
+- Signed changed-file packages support direct upgrades from 2.2.1 to 2.2.4,
+  2.2.7 to 2.2.9, and 2.2.11 to 2.2.34.
 
 ## 2.2.34 - The Right Song, Music Through Mic and Gaming Mode
 
