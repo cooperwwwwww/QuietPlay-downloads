@@ -1,3 +1,21 @@
+# QuietPlay 2.2.37
+
+QuietPlay 2.2.37 helps you find any song by humming, keeps your place in the list, and has a cleaner look.
+
+- **Hum any song:** open **Find a song** (the waveform button in the search bar) and choose **Hum**. Google doesn't offer its hum search to other apps, so QuietPlay shows a code with Google's instructions for the Google app on your phone, or opens AHA Music, a separate free website with ads, in your browser. Both happen outside QuietPlay and those services receive your recording; come back and search for the name they give you. **Hum a song you own (beta)** still works inside QuietPlay and stays on your PC.
+- **Sing or say the words:** one or two misheard words no longer hide the right song as often, and the best match comes first. Clear speech still works much better than singing.
+- **Fixed: losing your place.** After a song from the queue, a deleted song or a damaged file, the list carries on from where you were instead of starting over.
+- **Fixed:** a damaged song stopping the music with crossfade on; **Next** staying on a song that is on Repeat one; music staying paused after a microphone error; the microphone staying open if the Find a song window was closed or restarted at the wrong moment; lyrics marked as missing for hours after a short network drop.
+- **Cleaner and quicker:** a redesigned Find a song window, faster page changes, Settings keeps its place when you switch category, no gap in the Now playing panel, its button also closes it, and all your playlists are reachable on short windows.
+- **Lighter:** less background work while paused or idle, and mood playlists build faster in big libraries.
+
+**Already on 2.2.16 to 2.2.36:** the **Update now** notice above the player does it in one click, or open **Settings → Updates → Check for updates** (about **8.3 MB** from 2.2.34 to 2.2.36, **25.3 MB** from 2.2.24 to 2.2.33, **40.5 MB** from 2.2.16 to 2.2.23). **On 2.2.7 to 2.2.15:** the same steps (about **40.5 MB**). **On 2.2.2, 2.2.3 or 2.2.4:** the same steps, with **Download changed files** (about **40.5 MB**). Your music, library, playlists and settings stay in place.
+
+**On 2.2.1:** run `QuietPlayUpdater.exe` from this release for a direct changed-file upgrade. **On 2.2.0:** install `QuietPlay-2.2.37-Windows-Setup.exe` once over the existing app to enable file updates. Full setup is available for new PCs and repairs.
+
+Catalog data comes from Deezer's public catalog and Apple's iTunes Search; more search results come from Audius and Bandcamp; artist bios come from Wikipedia (CC BY-SA) and link to their article. Lyrics come from LRCLIB. QuietPlay is not affiliated with Google or AHA Music. Windows 10/11, 64-bit. Official release manifests are signed and every changed file's SHA-256 is checked. QuietPlay is still not Windows Authenticode-signed, so Windows may show a SmartScreen warning; see the [Windows security guide](https://github.com/cooperwwwwww/QuietPlay-downloads/blob/main/FAQ.md#windows-protected-your-pc). Verify downloads with `SHA256SUMS.txt`. Only download music you have permission to save. The OBS appearance editor remains unreleased.
+---
+
 # QuietPlay 2.2.36
 
 QuietPlay 2.2.36 makes lyrics match the song and tidies the look.

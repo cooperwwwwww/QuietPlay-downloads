@@ -2,7 +2,7 @@
 
 ## Unreleased - OBS Customization
 
-These features are not included in 2.2.36.
+These features are not included in 2.2.37.
 
 ### OBS Overlay Appearance
 
@@ -17,6 +17,21 @@ These features are not included in 2.2.36.
 - A sandboxed preview using the actual OBS renderer, even when the overlay
   server is off. Small browser sources scale the complete card instead of
   clipping its text. Existing saved colors and visibility choices are preserved.
+
+## 2.2.37 - Hum Any Song
+
+Released December 19, 2026 for Windows 10/11 (64-bit).
+
+- Find a song: redesigned window with Sing or say and Hum. Hum hands over to the Google app on a phone (code to Google's
+  instructions) or AHA Music in the browser; humming a song you own stays on the PC. Misheard words are tolerated better.
+- Fixed: the list starting over after a queued, deleted or damaged song; a damaged song stopping playback with crossfade
+  on; Next staying on a Repeat one song; music staying paused after a microphone error; the microphone staying open when
+  the window was closed or restarted at the wrong moment; lyrics marked missing for hours after a network drop.
+- UI: faster page changes, Settings keeps its place, no gap in Now playing and its button also closes it, and all
+  sidebar playlists reachable on short windows.
+- Less background work while paused or idle; mood playlists build faster in big libraries.
+- Signed changed-file packages support direct upgrades from 2.2.1 to 2.2.4,
+  2.2.7 to 2.2.9, and 2.2.11 to 2.2.36.
 
 ## 2.2.36 - Lyrics That Match
 
