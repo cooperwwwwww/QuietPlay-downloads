@@ -1,3 +1,21 @@
+# QuietPlay 2.2.36
+
+QuietPlay 2.2.36 makes lyrics match the song and tidies the look.
+
+- **Fixed: Earlier and Later worked backwards.** Pressing **Earlier** in the lyrics view made the lyrics later. The buttons now do what they say, and the label shows the direction ("0.5 s earlier", "In sync"). Timing you already set keeps working as before.
+- **The right version's timing:** lyrics timed for another recording (the album cut when you have the video, a remaster, a live take) used to be accepted when up to 18 seconds off. QuietPlay now compares the versions of the right length and uses the timing most of them agree on. If only a different-length version exists it is still shown, with a note that it may drift.
+- **No more lyrics from another song:** weak last-resort matches are refused.
+- **Retry works:** wrong lyrics used to be saved next to the song, where Retry and Clear cache could not replace them. Now only verified timing is saved, and **Retry** looks online again and replaces lyrics QuietPlay saved itself. A lyrics file you wrote yourself is never replaced. For a song that already has wrong lyrics, play it and press **Settings → Lyrics → Retry current song** once.
+- **A cleaner look:** the current lyric line stands out and lines are easier to tell apart; the volume slider is no longer squeezed (below 1700 px wide, Bass/Mid/Treble live in the Equalizer button); Home's filter row, cover alignment, page titles and divider lines are calmer.
+
+**Already on 2.2.16 to 2.2.35:** the **Update now** notice above the player does it in one click, or open **Settings → Updates → Check for updates** (about **8.3 MB** from 2.2.34 or 2.2.35, **25.3 MB** from 2.2.24 to 2.2.33, **40.5 MB** from 2.2.16 to 2.2.23). **On 2.2.7 to 2.2.15:** the same steps (about **40.5 MB**). **On 2.2.2, 2.2.3 or 2.2.4:** the same steps, with **Download changed files** (about **40.5 MB**). Your music, library, playlists and settings stay in place.
+
+**On 2.2.1:** run `QuietPlayUpdater.exe` from this release for a direct changed-file upgrade. **On 2.2.0:** install `QuietPlay-2.2.36-Windows-Setup.exe` once over the existing app to enable file updates. Full setup is available for new PCs and repairs.
+
+Catalog data comes from Deezer's public catalog and Apple's iTunes Search; more search results come from Audius and Bandcamp; artist bios come from Wikipedia (CC BY-SA) and link to their article. Lyrics come from LRCLIB. Windows 10/11, 64-bit. Official release manifests are signed and every changed file's SHA-256 is checked. QuietPlay is still not Windows Authenticode-signed, so Windows may show a SmartScreen warning; see the [Windows security guide](https://github.com/cooperwwwwww/QuietPlay-downloads/blob/main/FAQ.md#windows-protected-your-pc). Verify downloads with `SHA256SUMS.txt`. Only download music you have permission to save. The OBS appearance editor remains unreleased.
+
+---
+
 # QuietPlay 2.2.35
 
 QuietPlay 2.2.35 can find a song from a line you say or sing, uses less CPU, and looks tidier.

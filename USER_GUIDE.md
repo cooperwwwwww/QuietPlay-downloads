@@ -2,7 +2,7 @@
 
 [QuietPlay](README.md) | [FAQ](FAQ.md) | [Downloads](https://github.com/cooperwwwwww/QuietPlay-downloads/releases)
 
-This guide is for **QuietPlay 2.2.35** on Windows. Sections marked in development
+This guide is for **QuietPlay 2.2.36** on Windows. Sections marked in development
 describe upcoming features, not the current download.
 
 ## Jump to a Topic
@@ -373,6 +373,16 @@ late; each song remembers its own timing (Settings → Lyrics → **Reset all**)
 Lyrics come from files saved beside the song, the song's tags, or LRCLIB
 online. The next song's lyrics are fetched ahead of time.
 
+If the lyrics don't line up (from 2.2.36):
+
+- Lyrics show **too late**: press **Earlier**. They show **too soon**: press **Later**. The label says where you are
+  ("0.5 s earlier", "In sync"); **Reset** goes back.
+- If the header says the lyrics were **timed for a longer or shorter version**, your file is a different recording
+  than the lyrics were made for (often a music video with an intro), so they may drift; Earlier/Later is the fix.
+- Wrong lyrics, or timing that is off by a lot? Play the song, then **Settings → Lyrics → Retry current song** looks online again and replaces lyrics
+  QuietPlay saved for that song. QuietPlay picks the timing that the versions of the right length agree on, and only
+  saves lyrics next to the song once they're verified. A lyrics file you made yourself is never replaced.
+
 ## Search and Download Music
 
 Online search is optional (Settings → Search & Downloads). Online results show
@@ -500,7 +510,7 @@ Showing a song title doesn't grant permission to broadcast the recording.
 ### Overlay Customization (Unreleased)
 
 The following controls are implemented in the development build and are **not
-in the current 2.2.35 installer**. The existing download still has the basic
+in the current 2.2.36 installer**. The existing download still has the basic
 overlay options in Streaming settings.
 
 Open **Settings → Streaming → Overlay appearance** in the upcoming build:
@@ -585,18 +595,18 @@ Backups are retained for the two most recent update transactions.
 The release signature is separate from Windows Authenticode; QuietPlay is still
 not Windows code-signed, and Windows security warnings and blocks still apply.
 
-### Updating to 2.2.35
+### Updating to 2.2.36
 
-Use the update screen above. From **2.2.34** the download is about **8.3 MB** (about **25.3 MB** from 2.2.24 to 2.2.33), from **2.2.24 to 2.2.27** about **25.2 MB**,
+Use the update screen above. From **2.2.34 or 2.2.35** the download is about **8.3 MB** (about **25.3 MB** from 2.2.24 to 2.2.33), from **2.2.24 to 2.2.27** about **25.2 MB**,
 and from **2.2.2 to 2.2.23** about **40.4 MB**.
 A bar shows the check, the download, verification and, in the updater window, each file as it is installed. It reuses the unchanged runtime
 files, so no full installer is needed for a healthy installation.
 
 ### First Upgrade From an Older Version
 
-- **2.2.0:** download the official **2.2.35 Windows Setup** and run it over the
+- **2.2.0:** download the official **2.2.36 Windows Setup** and run it over the
   existing installation once. Do not uninstall first. This enables file updates.
-- **2.2.1:** download **QuietPlayUpdater.exe** from the official **2.2.35 release**,
+- **2.2.1:** download **QuietPlayUpdater.exe** from the official **2.2.36 release**,
   run it, choose **Download changed files**, then **Update and restart**. This
   transfers about 40 MB instead of the full setup. Full setup is also available.
 

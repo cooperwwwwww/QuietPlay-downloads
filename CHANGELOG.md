@@ -2,7 +2,7 @@
 
 ## Unreleased - OBS Customization
 
-These features are not included in 2.2.35.
+These features are not included in 2.2.36.
 
 ### OBS Overlay Appearance
 
@@ -17,6 +17,19 @@ These features are not included in 2.2.35.
 - A sandboxed preview using the actual OBS renderer, even when the overlay
   server is off. Small browser sources scale the complete card instead of
   clipping its text. Existing saved colors and visibility choices are preserved.
+
+## 2.2.36 - Lyrics That Match
+
+Released December 19, 2026 for Windows 10/11 (64-bit).
+
+- Fixed: the Earlier and Later lyric timing buttons worked backwards; the label now states the direction.
+- Lyrics: weak last-resort matches are refused; for timed lyrics the same-length LRCLIB versions are compared and the
+  timing most agree on is used; a different-length version is flagged in the lyrics header; timed lyrics are only saved
+  beside the song when verified; Retry replaces lyrics QuietPlay saved itself (never a user-written .lrc).
+- UI: clearer lyrics view; Bass/Mid/Treble move into the Equalizer button below 1700 px so the volume slider has room;
+  calmer Home pills, aligned covers, smaller page titles, fewer divider lines, no cover zoom or dark-theme shadows.
+- Signed changed-file packages support direct upgrades from 2.2.1 to 2.2.4,
+  2.2.7 to 2.2.9, and 2.2.11 to 2.2.35.
 
 ## 2.2.35 - Find a Song by Voice
 
