@@ -2,7 +2,7 @@
 
 [QuietPlay](README.md) | [FAQ](FAQ.md) | [Downloads](https://github.com/cooperwwwwww/QuietPlay-downloads/releases)
 
-This guide is for **QuietPlay 2.2.33** on Windows. Sections marked in development
+This guide is for **QuietPlay 2.2.34** on Windows. Sections marked in development
 describe upcoming features, not the current download.
 
 ## Jump to a Topic
@@ -258,6 +258,30 @@ For one song, right-click it and choose **Listening stats**: plays, time
 listened, first and last play, plays by month, songs you often play it after,
 and songs that go well with it.
 
+### Music through mic
+
+From 2.2.34, **Music through mic** in the sidebar sends your music into a virtual microphone, mixed with your real
+mic, so people in Discord, games and calls hear your voice and your music together. You keep hearing the music too.
+
+1. Open **Music through mic**. If it says you need a virtual mic, press **Install VB-CABLE** (free; Windows asks for
+   permission and may ask you to restart).
+2. Pick your microphone and press **Turn on**, then play a song. The meters show your mic, the music and what others
+   hear. Set **Music volume for others** and **Mic volume**; **Mute mic** keeps only the music going.
+3. In Discord (User Settings › Voice & Video) choose **CABLE Output (VB-Audio Virtual Cable)** as the **Input Device**
+   and keep the **Output Device** on your headphones. Set Noise Suppression to None and turn off Echo Cancellation,
+   or the music gets filtered out. In games and call apps, pick the same microphone.
+
+Wear headphones: with speakers, your mic picks up the music and your friends' voices. Your microphone is only used
+while Music through mic is on, and nothing is recorded. One VB-CABLE can't be used for OBS music routing at the same
+time; use a second virtual cable for OBS.
+
+### Gaming mode
+
+From 2.2.34, the **Gaming mode** button at the bottom of the sidebar switches between **Auto**, **On** and **Off**.
+On **Auto** it turns on by itself while a full-screen game runs. QuietPlay then uses as little CPU as it can: no
+visualizer, animations or blur, the clock updates once a second, and recommendations and library upkeep wait until
+you're done. The music itself sounds exactly the same.
+
 ### QuietPlay Wrapped
 
 From 2.2.33, every **December** QuietPlay makes your year in music, like Spotify Wrapped. Open
@@ -457,7 +481,7 @@ Showing a song title doesn't grant permission to broadcast the recording.
 ### Overlay Customization (Unreleased)
 
 The following controls are implemented in the development build and are **not
-in the current 2.2.33 installer**. The existing download still has the basic
+in the current 2.2.34 installer**. The existing download still has the basic
 overlay options in Streaming settings.
 
 Open **Settings → Streaming → Overlay appearance** in the upcoming build:
@@ -542,18 +566,18 @@ Backups are retained for the two most recent update transactions.
 The release signature is separate from Windows Authenticode; QuietPlay is still
 not Windows code-signed, and Windows security warnings and blocks still apply.
 
-### Updating to 2.2.33
+### Updating to 2.2.34
 
-Use the update screen above. From **2.2.28 to 2.2.32** the download is about **8.2 MB**, from **2.2.24 to 2.2.27** about **25.2 MB**,
+Use the update screen above. From **2.2.24 to 2.2.33** the download is about **25.3 MB**, from **2.2.24 to 2.2.27** about **25.2 MB**,
 and from **2.2.2 to 2.2.23** about **40.4 MB**.
 A bar shows the check, the download, verification and, in the updater window, each file as it is installed. It reuses the unchanged runtime
 files, so no full installer is needed for a healthy installation.
 
 ### First Upgrade From an Older Version
 
-- **2.2.0:** download the official **2.2.33 Windows Setup** and run it over the
+- **2.2.0:** download the official **2.2.34 Windows Setup** and run it over the
   existing installation once. Do not uninstall first. This enables file updates.
-- **2.2.1:** download **QuietPlayUpdater.exe** from the official **2.2.33 release**,
+- **2.2.1:** download **QuietPlayUpdater.exe** from the official **2.2.34 release**,
   run it, choose **Download changed files**, then **Update and restart**. This
   transfers about 40 MB instead of the full setup. Full setup is also available.
 

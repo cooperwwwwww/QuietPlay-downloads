@@ -1,3 +1,21 @@
+# QuietPlay 2.2.34
+
+QuietPlay 2.2.34 fixes the wrong song playing, adds Music through mic and a real Gaming mode, and makes your music sound better.
+
+- **Fixed: it said one song was playing but played another.** When a song couldn't be opened (a damaged or half-downloaded file, or a slow PC starting the decoder), QuietPlay showed the new title while the previous song kept playing. Now the old song stops, the song is skipped and a message says why. The player also no longer freezes after a damaged song, shuffle no longer gets stuck on one, Up next always shows the song that really plays next, and the queue's **Play now** always plays the song you clicked.
+- **Music through mic:** a new tab in the sidebar. Your music goes into a virtual microphone, mixed with your real mic, so people in Discord, games and calls hear your voice and your music together, while you keep hearing it yourself. Separate music and mic volume, mute, live meters and a 3-step guide. It uses the free VB-CABLE driver (one-click install from the tab). Your mic is only used while you have it turned on.
+- **Gaming mode:** the button at the bottom of the sidebar. On **Auto** it switches on by itself while a full-screen game runs. QuietPlay then uses as little CPU as it can: no visualizer, animations or blur, fewer updates, background refreshes paused. The music sounds exactly the same.
+- **Better sound:** songs at 44.1 kHz (most CD rips and purchases) and hi-res files are converted with a high-quality resampler, so treble is no longer dulled or distorted. A larger audio buffer stops crackles when the app is busy (clicking the search bar could cause them). Downloads on **auto** quality now keep the best quality (high-quality MP3, or the original Opus/M4A stream untouched) instead of about 128 kbps.
+- **Lighter:** the seek bar and clock update 4 times a second instead of every screen frame, and clicking the search bar no longer rebuilds every mood.
+
+**Already on 2.2.16 to 2.2.33:** the **Update now** notice above the player does it in one click, or open **Settings → Updates → Check for updates** (about **25.3 MB** from 2.2.24 to 2.2.33, a bit more than usual because the downloader was updated; **40.5 MB** from 2.2.16 to 2.2.23). **On 2.2.7 to 2.2.15:** the same steps (about **40.5 MB**). **On 2.2.2, 2.2.3 or 2.2.4:** the same steps, with **Download changed files** (about **40.5 MB**). Your music, library, playlists and settings stay in place.
+
+**On 2.2.1:** run `QuietPlayUpdater.exe` from this release for a direct changed-file upgrade. **On 2.2.0:** install `QuietPlay-2.2.34-Windows-Setup.exe` once over the existing app to enable file updates. Full setup is available for new PCs and repairs.
+
+Catalog data comes from Deezer's public catalog and Apple's iTunes Search; more search results come from Audius and Bandcamp; artist bios come from Wikipedia (CC BY-SA) and link to their article. Windows 10/11, 64-bit. Official release manifests are signed and every changed file's SHA-256 is checked. QuietPlay is still not Windows Authenticode-signed, so Windows may show a SmartScreen warning; see the [Windows security guide](https://github.com/cooperwwwwww/QuietPlay-downloads/blob/main/FAQ.md#windows-protected-your-pc). Verify downloads with `SHA256SUMS.txt`. Only download music you have permission to save. The OBS appearance editor remains unreleased. VB-CABLE is a free driver by VB-Audio; QuietPlay only offers to install the copy included in its download.
+
+---
+
 # QuietPlay 2.2.33
 
 QuietPlay 2.2.33 brings **QuietPlay Wrapped**: your year in music, every December.

@@ -2,7 +2,7 @@
 
 ## Unreleased - OBS Customization
 
-These features are not included in 2.2.33.
+These features are not included in 2.2.34.
 
 ### OBS Overlay Appearance
 
@@ -17,6 +17,23 @@ These features are not included in 2.2.33.
 - A sandboxed preview using the actual OBS renderer, even when the overlay
   server is off. Small browser sources scale the complete card instead of
   clipping its text. Existing saved colors and visibility choices are preserved.
+
+## 2.2.34 - The Right Song, Music Through Mic and Gaming Mode
+
+Released December 19, 2026 for Windows 10/11 (64-bit).
+
+- Fixed: when a song couldn't be opened (damaged or partial file, slow decoder start, Navidrome stream error) the old
+  song kept playing under the new title; the player thread could die after a damaged next song; shuffle could stick on
+  a failed song; Smart shuffle could play a different song than Up next showed; queue Play now could play the wrong
+  item. The decoder now gets 20 s to start on slow PCs.
+- Music through mic: music mixed with your real mic into a virtual microphone (VB-CABLE) for Discord, games and calls.
+- Gaming mode (Auto/On/Off): minimal CPU while a full-screen game runs; playback untouched.
+- Sound: high-quality resampling for 44.1/88.2/96 kHz files; 120 ms audio buffer (no crackle under load); 'auto'
+  download quality keeps the best quality.
+- Lighter: seek bar and clock no longer redraw every frame; the search bar no longer rebuilds moods on every click;
+  online search waits for 3 letters.
+- Signed changed-file packages support direct upgrades from 2.2.1 to 2.2.4,
+  2.2.7 to 2.2.9, and 2.2.11 to 2.2.33.
 
 ## 2.2.33 - QuietPlay Wrapped
 
