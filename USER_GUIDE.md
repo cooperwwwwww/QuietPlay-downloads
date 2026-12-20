@@ -2,7 +2,7 @@
 
 [QuietPlay](README.md) | [FAQ](FAQ.md) | [Downloads](https://github.com/cooperwwwwww/QuietPlay-downloads/releases)
 
-This guide is for **QuietPlay 2.2.37** on Windows. Sections marked in development
+This guide is for **QuietPlay 2.2.38** on Windows. Sections marked in development
 describe upcoming features, not the current download.
 
 ## Jump to a Topic
@@ -52,8 +52,10 @@ and settings are stored in `%APPDATA%\QuietPlay`. Upgrades keep them.
 
 ## Add Existing Music
 
-- Select **Add music** or **Add folder** at the bottom of the sidebar, or drag
-  files and folders onto the window.
+- Select **Add music** at the bottom of the sidebar and choose
+  **Add music files…** or **Add a folder…**, or drag files and folders onto
+  the window. While your library is empty, Home also has **Add music** and
+  **Add folder** buttons.
 - **Watch the Music folder** (Settings → Library, on by default) adds new
   songs from your Music folder automatically.
 - **Watch Downloads** can import new audio from Downloads into a playlist and
@@ -63,24 +65,32 @@ Untagged files named like `Artist - Title.mp3` are read as artist and title.
 
 ## Find and Play
 
+- **The sidebar** (new layout from 2.2.38) has **Home** and **Search** at the top, then **Liked songs**,
+  **Downloaded songs**, **Recently played**, **Artists** and **Albums**, then your **Playlists** (click
+  the heading to open the page; **+** makes a new one). At the bottom are **Your listening**, **Wrapped**
+  (in December), **Music through mic**, **Gaming mode**, **Add music** and **Settings**.
 - **Home** (from 2.2.27) works like Spotify's. From 2.2.31 it also has everything that was on Discover
   (your listening stats, every mix and your library's genres) and about ten times more recommendations:
   playlists with each of your top artists, for your genres, for 20 moods and activities and for every
   decade, the most popular playlists, and a radio of new songs for each of your top artists. Rows further
-  down load as you scroll to them. It starts with a greeting and filters: **All**, **Made for you**,
-  **Playlists** and **New music**, plus a **Downloaded songs** button. Below are quick-access tiles
-  for Liked Songs, your playlists and mixes (point at one and press play), then rows of cards:
+  down load as you scroll to them. From 2.2.38 it starts with a greeting
+  and a card for the song you stopped at: **Resume** goes on with it, and **Shuffle my music** plays
+  your whole library in a mixed order. Next to it are quick tiles for Liked songs, your playlists and
+  your most played albums (point at one and press play). Below are the filters **All**, **Made for
+  you**, **Playlists** and **New music**, plus a **Downloaded songs** link, then rows of mixes, songs,
+  albums and artists:
   **Made for you**, **Recommended for today** (about 100 songs you don't have yet), **Jump back in**,
   **Your top artists**, **More from artists you love**, **Because you listen to…**, **More like…**,
   **Release Radar**, **Albums you might like**, **New & notable**, **Top songs right now**, **Popular
-  playlists**, **Top albums**, **Popular artists** and **Your favorite albums**. Click a song card to hear
+  playlists**, **Top albums**, **Popular artists** and **Your favorite albums**. Click a song to hear
   a preview, and use the arrows to see more of a row. The personal rows are prepared in the background
   after QuietPlay opens and refreshed every few hours. QuietPlay remembers the chip you picked.
-- Click a recommended song to preview it. Open a recommended playlist (marked **New**) to see every song,
+- Click a recommended song to preview it, or press the download button next to it to download it. Open a
+  recommended playlist (the line under its name says how many new songs it has) to see every song,
   preview, download a song, or **Download & save** the full mix. Recommendations stay loaded when you
   switch tabs.
 - **Downloaded songs** (from 2.2.31, in the sidebar, or **Alt+D**) lists every song you've downloaded with
-  **Play** and **Shuffle**. Filter by genre and sort by recently added, title, artist and more. Opening a
+  **Play** and **Shuffle play**. Filter by genre and sort by recently added, title, artist and more. Opening a
   genre under **Your genres** on Home shows its songs here.
 - **Search** (Ctrl+F or the search bar) finds songs, artists, albums and
   playlists, ranks the best matches first, ignores accents and punctuation,
@@ -90,9 +100,12 @@ Untagged files named like `Artist - Title.mp3` are read as artist and title.
   playlist, album and song links. While you type, it offers shortcuts to a
   mood ("chill"), an artist, a playlist or a genre; press the shortcut or keep
   reading the full results below.
-- **Search** in the sidebar opens a browse page: a **How are you feeling?** box,
-  11 mood mixes, **Browse by genre** and quick picks (**Surprise me**, **Never
-  played**, **Forgotten favorites**, **Most played**, **Recently added**).
+- **Search** in the sidebar opens a browse page,
+  **Find something to play**: a box where you say how you feel (press **Find
+  music**), 11 mood mixes, **New & notable** albums, **Browse all** genres, and
+  **From your library** with quick picks (**Surprise me**, **Never played**,
+  **Forgotten favorites**, **Most played**, **Recently added**) and your own
+  genres.
 - **Mood mixes** use your songs, picked with Deezer's editorial mood playlists
   and your listening. A mood page shows your songs (with **Show all**), then
   **Playlists for this mood** from Deezer's editors (open one to preview, or
@@ -102,8 +115,9 @@ Untagged files named like `Artist - Title.mp3` are read as artist and title.
   for genres, a few artists, how many new artists to mix in and whether to skip explicit songs (skip any step), then Home shows songs
   and playlists to start with, each with **Save & download**. Retake the quiz
   from the **Search** page, or hide Starter picks with the **×** on Home.
-- Recommended playlists on Home have **Save & download**, which
-  adds the playlist to your playlists and downloads every song into it.
+- Open a recommended playlist on Home and press **Save & download** (or
+  **Download & save**) to add it to your playlists and download every song
+  into it.
 - **Ctrl+K** opens quick play: type and press Enter to play a song or run a command.
 - Right-click any song for Play next, Add to queue, Add to playlist, Song
   radio, Show lyrics, **Listening stats**, Edit song info and more.
@@ -111,6 +125,9 @@ Untagged files named like `Artist - Title.mp3` are read as artist and title.
   albums. Artist pages list your most played songs by that artist.
 - **Recently played** has a Songs view and a **History** view of every play by
   day, showing what you finished and what you skipped.
+- **Play** and **Shuffle play** stay at the top while you scroll (from 2.2.38) on
+  Downloaded songs, Liked songs, Recently played, and the pages of albums,
+  artists, playlists and mixes in your library.
 
 ## Mixes, Radio and Autoplay
 
@@ -121,13 +138,13 @@ lookups supply songs and related artists for online recommendations.
   played…, Forgotten favorites, Deep cuts, New to you, Never skipped, Recently
   added, genre mixes and your top artist's essentials. Mixes refresh daily.
   Save any mix as a playlist.
-- **Artists you might like** suggests songs by artists you don't have yet,
-  picked from what listeners of your most-played artists also play (Deezer).
-  Each card says which of your artists led to it.
-- **New from your artists** shows songs by the artists you play most that
-  aren't in your library. Point at a card to preview 30 seconds, download it,
-  or dismiss it. Artist pages show popular songs you're missing too.
-  (Settings → Search & Downloads → **Suggest new songs**.)
+- **More like…** rows on Home show artists similar to the ones you play most
+  (from Deezer). **Because you listen to…** rows show popular songs by similar
+  artists, only ones you don't have yet.
+- **More from artists you love** on Home shows popular songs by the artists you
+  play most that aren't in your library. Click a song to preview 30 seconds, or
+  press the download button to its right. Artist pages list popular songs too,
+  and mark the ones you have.
 - **Song radio** and **Artist mix** start from songs you usually play together.
 - **Autoplay** (Settings → Playback) keeps playing similar songs when a list ends. From 2.2.29 it chooses
   freshly from many similar songs each time, and leaves out songs you heard in the last 6 hours or skipped.
@@ -137,7 +154,7 @@ lookups supply songs and related artists for online recommendations.
   shuffle and autoplay don't pick a song you heard in the last few hours, already played this session or
   skipped this session, while there's something else to play.
 - **Smart shuffle** (from 2.2.29): from 2.2.31 it is the only shuffle and it's on by default; the shuffle
-  button (marked ✦) and **S** turn it on and off, and off stays off. It learns as you listen: a song you skip doesn't come back this
+  button (filled in while it's on) and **S** turn it on and off, and off stays off. It learns as you listen: a song you skip doesn't come back this
   session, each skip makes that genre and artist less likely for about an hour and each song you finish
   makes them more likely again, what's coming up reorders when you skip, and after every few songs it
   mixes in a song from your library that fits. Albums and playlists played in order are not changed.
@@ -148,7 +165,7 @@ lookups supply songs and related artists for online recommendations.
 
 Available in QuietPlay **2.2.1 and later**; also on Home since **2.2.3**.
 
-1. Open **Home → Made for you → Playlists for you**, or the **Playlists** filter on Home. QuietPlay ranks recommendations
+1. Open **Home** and find the **Made for you** row, or press the **Made for you** filter. QuietPlay ranks recommendations
    from your plays, completed listens, likes, recent listening, skips and
    dislikes, then combines them with related-artist catalog results.
 2. Choose a playlist to see its complete list of **50–60 different songs**.
@@ -160,8 +177,8 @@ Available in QuietPlay **2.2.1 and later**; also on Home since **2.2.3**.
 4. Choose **Download & save N songs** to queue the whole playlist as one job.
    Completed downloads appear together in a new local playlist. Use the
    Downloads panel for progress or cancellation; downloaded songs play in full.
-5. Choose **Show more** under the song shelves to reveal more recommendations,
-   or **Refresh recommendations** to update the catalog pool.
+5. Use the arrows on a row, or scroll down Home, to see more recommendations.
+   They update by themselves.
 
 Picks use artist variety, daily ordering and overlap checks. The app does not
 repeat songs to reach the playlist length: a full playlist appears only when
@@ -169,7 +186,8 @@ at least 50 eligible recommendations are available. Results depend on your
 listening history and catalog availability; counts can vary. Catalog results
 normally refresh after six hours. Existing owned-song, dislike and dismissed
 recommendation filters still apply. Turn off **Suggest new songs** in
-Settings → Search & Downloads to disable online recommendations.
+Settings → Search & Downloads to stop these playlists. Other online rows on Home
+stay; **Work offline** stops all internet use.
 
 ### Bring Your Taste From Other Apps
 
@@ -177,8 +195,8 @@ QuietPlay can learn what you like in another music app, the way Spotify's "Impor
 does: with [TuneMyMusic](https://www.tunemymusic.com). It only shapes recommendations: **nothing is
 downloaded, no playlists are created, and QuietPlay never asks for your passwords.**
 
-1. Open **Settings → Playback → Import your music** and press **Get started**. TuneMyMusic opens
-   in your browser.
+1. Open **Settings → Playback → Import your music** and press **Get started**, then
+   **Get started** again in the window that opens. TuneMyMusic opens in your browser.
 2. In TuneMyMusic, choose the app your music is in now (Spotify, Apple Music, YouTube Music, Amazon
    Music, Tidal, Deezer, SoundCloud and more) and sign in there.
 3. Pick your liked songs and the playlists that sound most like you.
@@ -223,11 +241,11 @@ bios come from Wikipedia and link to their article.
 - **Album and playlist pages** list every song. Click a cover to hear a 30-second preview. Songs you have
   say **In library**; **Download** gets one song and **Save & download** saves the whole list as a playlist
   (songs you already have are added, not downloaded again).
-- **Charts and new music** (Search page → **Charts and new music**) has the Top 50, New & notable, top
+- **Charts and new music** (Search page → **Show all** next to **New & notable**) has the Top 50, New & notable, top
   albums, top artists and popular playlists.
 - **Release Radar** on Home lists releases from the last month by artists you follow or play most.
 - **Recommended songs** at the bottom of your playlists suggests songs that fit them.
-- **Your year in music** (Your listening → the button next to the time periods) recaps your year.
+- **Your year in music** is now [QuietPlay Wrapped](#quietplay-wrapped), which comes back every December.
 - **About the artist** (from 2.2.27) in the Now playing panel, below Up next: the artist's photo, fans,
   **Follow** and their bio (**Read more** shows all of it). Click the photo to open the artist page.
   **Credits** below it lists the song's artists, album, genre and year.
@@ -262,7 +280,8 @@ and songs that go well with it.
 
 From 2.2.35, the waveform button at the right of the search bar finds a song from a line you say or sing.
 
-1. Press the button, stay on **Sing or say** and tap the big circle. Your music pauses while it listens.
+1. Press the button, stay on **Sing the words** and tap the big circle. It says **Opening your microphone…**
+   first; start when it says **Listening…**. Your music pauses while it listens.
 2. Say or sing a line from the song, clearly and close to the microphone. It stops by itself when you finish.
 3. Pick the song from the list; the best match is first. **Play** means you own it; **Search** opens it in online search.
 
@@ -270,21 +289,28 @@ If it mishears you, correct the words in the box and press **Search**; you can a
 built-in speech recognition does the listening on your PC, so it needs a Windows speech language installed, and it
 understands spoken words much better than real singing or a noisy room.
 
-**To hum a song** (from 2.2.37), choose **Hum** at the top of the window. There are three ways:
+Not the right song? After a search (from 2.2.38), press **Search Google for these words**. Google's results for the
+words you sang or typed open in your browser.
 
-- **Any song: Google on your phone.** Google doesn't offer its hum search to other apps, so QuietPlay shows a code that
-  opens Google's own instructions. In the Google app tap the microphone, then **Search a song**, and hum for 10 to 15
-  seconds.
-- **Any song: on this PC, in your browser.** Opens AHA Music, a separate free website with ads. It asks for your
-  microphone, and its own terms, age limit and privacy policy apply.
-- **Hum a song you own (beta)** stays inside QuietPlay. Turn it on once so QuietPlay can learn your songs' melodies in
-  the background, then hum about 8 seconds of the tune on "la" or "da". It works best on songs with a clear lead melody.
+**To hum a song** (from 2.2.37), choose **Hum the tune** at the top of the window. There are three ways:
 
-Google and AHA Music don't send the name back to QuietPlay: when you have it, come back and search for it.
+- **Any song: Google on your phone.** Google doesn't offer its hum search to other apps, so QuietPlay shows the steps
+  and a code that opens Google's own instructions. In the Google app tap the microphone, then **Search a song**, and
+  hum or sing for 10 to 15 seconds. Type the name it finds into **Song name from Google** and press **Find it**:
+  QuietPlay lists the matching songs, ready to play or search (from 2.2.38).
+- **Any song: on this PC, in your browser.** Open **No phone? Hum on this PC in your browser** and press **Open AHA
+  Music**. This is a separate free website with ads. It asks for your microphone, and its own terms, age limit and
+  privacy policy apply.
+- **Hum a song you own (beta)** stays inside QuietPlay. Turn on **Learn the tunes in my library** once so QuietPlay
+  can learn your songs' melodies in the background, then tap the circle and hum about 8 seconds of the tune on "la" or "da". It works best on songs with a clear lead melody.
 
-With **Sing or say** and **Hum a song you own**, your voice is recorded only while it listens, stays in memory and is
-never saved or uploaded; only the recognised words are sent to the song search. If you use Google or AHA Music, your
-recording goes to them, not to QuietPlay.
+Google and AHA Music don't send the name back to QuietPlay: when you have it, come back and type it into **Song name
+from Google**.
+
+With **Sing the words** and **Hum a song you own**, your voice is recorded only while it listens, stays in memory and is
+never saved or uploaded. Only the words you sang or typed, or the song name you typed, are sent to Apple's iTunes
+Search. The words go to Google only when you press **Search Google for these words**. Humming a song you own sends
+nothing. If you hum into the Google app or AHA Music, your recording goes to them, not to QuietPlay.
 
 ### Music through mic
 
@@ -294,10 +320,22 @@ mic, so people in Discord, games and calls hear your voice and your music togeth
 1. Open **Music through mic**. If it says you need a virtual mic, press **Install VB-CABLE** (free; Windows asks for
    permission and may ask you to restart).
 2. Pick your microphone and press **Turn on**, then play a song. The meters show your mic, the music and what others
-   hear. Set **Music volume for others** and **Mic volume**; **Mute mic** keeps only the music going.
+   hear. Set **Volume for others** under **Your music** and **Volume** under **Your voice**; **Mute** keeps
+   only the music going.
 3. In Discord (User Settings › Voice & Video) choose **CABLE Output (VB-Audio Virtual Cable)** as the **Input Device**
-   and keep the **Output Device** on your headphones. Set Noise Suppression to None and turn off Echo Cancellation,
-   or the music gets filtered out. In games and call apps, pick the same microphone.
+   and keep the **Output Device** on your headphones. Set Discord's own Noise Suppression to None and turn off
+   Echo Cancellation and Automatic Gain Control, or the music gets filtered out; QuietPlay cleans up your voice
+   instead. In games and call apps, pick the same microphone.
+
+**Noise suppression** (from 2.2.38), under **Your voice**, cleans your voice before others hear it:
+
+- **Off** sends your voice exactly as your mic hears it.
+- **Normal** (the default) turns down fans, hum, hiss and typing.
+- **Strong** turns them down more, for loud rooms. It can make a quiet voice sound thinner.
+
+It works only on your voice; your music is never filtered. It runs on your PC, and nothing is recorded or uploaded.
+**Normal** and **Strong** make your voice arrive about 50 ms later than with **Off**. If your voice sounds thin or cut
+off, choose **Normal**, or **Off** if it still does.
 
 Wear headphones: with speakers, your mic picks up the music and your friends' voices. Your microphone is only used
 while Music through mic is on, and nothing is recorded. One VB-CABLE can't be used for OBS music routing at the same
@@ -305,7 +343,10 @@ time; use a second virtual cable for OBS.
 
 ### Gaming mode
 
-From 2.2.34, the **Gaming mode** button at the bottom of the sidebar switches between **Auto**, **On** and **Off**.
+From 2.2.34, **Gaming mode** near the bottom of the sidebar shows its state on the right: **Auto**, **On** or **Off**.
+Click it to choose **Auto: during full-screen games** (the default), **Always on** or **Off**. If the window is low or
+the sidebar is collapsed you see only its icon; point at it to read the state. **Ctrl+Shift+G** turns it on, or back to
+Auto; while Auto has it on for a game, the shortcut turns it off.
 On **Auto** it turns on by itself while a full-screen game runs. QuietPlay then uses as little CPU as it can: no
 visualizer, animations or blur, the clock updates once a second, and recommendations and library upkeep wait until
 you're done. The music itself sounds exactly the same.
@@ -324,12 +365,15 @@ year it's hidden.
   what you play) and your **listening personality**.
 - At the end, save your top songs as a playlist or shuffle them.
 
-Wrapped is made on your PC from what you played since January 1. Only the release years of your top
-songs are looked up online, when your files don't have them.
+Wrapped is made on your PC from what you played since January 1. Only your top
+artist's photo, and the release years of top songs whose files don't have them, are looked up online.
 
 ## Playlists
 
-- Create playlists with **New playlist** or by right-clicking songs.
+- Click **Playlists** in the sidebar to see them all. From 2.2.38 they show as covers; the button next to
+  the filter box switches between covers and a list.
+- Create playlists with **New playlist**, the **+** next to **Playlists** in the sidebar, or by
+  right-clicking songs.
 - Drag songs to reorder, pin playlists to the sidebar, rename, describe,
   duplicate, export (M3U8 or JSON) and import.
 - Removing songs from a playlist and deleting a playlist can be undone.
@@ -341,11 +385,11 @@ songs are looked up online, when your files don't have them.
 
 From 2.2.32 you can group playlists into folders, like in Spotify.
 
-- On the **Playlists** page, press **New folder** and give it a name.
+- On the **Playlists** page, press the **New folder** icon at the top and give it a name.
 - Drag a playlist onto a folder, in Playlists or in the sidebar, or right-click a playlist and choose
   **Move to folder**. A playlist is in one folder at a time.
 - Click a folder to open or close it; QuietPlay remembers how you left it.
-- **Play** and **Shuffle** on a folder play every playlist in it. Right-click a folder for **Add to queue**,
+- **Play** on a folder plays every playlist in it. Right-click a folder for **Shuffle**, **Add to queue**,
   **Rename** and **Delete folder**.
 - To take a playlist out, drag it onto **Playlists** in the sidebar (or the drop area that appears while
   you drag), or choose **Move to folder → Remove from…**. Deleting a folder keeps its playlists.
@@ -371,12 +415,13 @@ Settings → Library:
   a look. Choose a genre to change all of an artist's songs; your choice is kept
   for songs you add later. A genre you set on a single song always wins.
 - **Edit several songs at once**: select songs (Ctrl or Shift click), right-click
-  and choose **Edit info for N songs**, or select **Edit genre…** on an artist
-  page. Fill in only what should change; blank fields keep each song as it is.
+  and choose **Edit info for N songs**, or open **⋯** (More actions) on an artist
+  page and choose **Edit genre, album or artist…**. Fill in only what should change; blank fields keep each song as it is.
 
 ## Lyrics
 
-Lyrics appear in the Now Playing panel; **Open** shows the full view. Timed
+Lyrics appear in the Now Playing panel; **Open lyrics**, or the lyrics
+button in the player bar, shows the full view. Timed
 lyrics follow the song. Use **Earlier/Later** if a song's lyrics are early or
 late; each song remembers its own timing (Settings → Lyrics → **Reset all**).
 Lyrics come from files saved beside the song, the song's tags, or LRCLIB
@@ -386,7 +431,7 @@ If the lyrics don't line up (from 2.2.36):
 
 - Lyrics show **too late**: press **Earlier**. They show **too soon**: press **Later**. The label says where you are
   ("0.5 s earlier", "In sync"); **Reset** goes back.
-- If the header says the lyrics were **timed for a longer or shorter version**, your file is a different recording
+- If a line above the lyrics says they are **timed for a longer or shorter version**, your file is a different recording
   than the lyrics were made for (often a music video with an intro), so they may drift; Earlier/Later is the fix.
 - Wrong lyrics, or timing that is off by a lot? Play the song, then **Settings → Lyrics → Retry current song** looks online again and replaces lyrics
   QuietPlay saved for that song. QuietPlay picks the timing that the versions of the right length agree on, and only
@@ -484,12 +529,14 @@ server returns. Your listening history is kept for recommendations.
   switch to, QuietPlay asks whether to play there, within about a second (from 2.2.24).
 - The **mini player** (button at the bottom right) is a small always-on-top
   window with adjustable opacity.
-- **Sleep timer:** the moon button in the player bar pauses after 15–90 minutes or at the end of
+- When the QuietPlay window is narrow, the equalizer, sleep timer and mini player buttons move into
+  **More controls** (**…**) at the bottom right.
+- **Sleep timer:** the timer button in the player bar pauses after 15–90 minutes or at the end of
   the song. It lights up while a timer runs.
 - **Queue:** open the queue and use the **×** on an upcoming song to take it out of this
   play-through. Nothing is deleted or disliked.
 - **Up next** (from 2.2.25): Now playing lists the next five songs; click one to play it. From 2.2.30,
-  right-click one for its menu, point at it and press **×** to take it out of Up next, and press **Queue**
+  right-click one for its menu, point at it and press **×** to take it out of Up next, and press **Open queue**
   to open the full queue; each song shows its length. With Smart shuffle on, songs it added are marked ✦
   and a line shows what it's playing less of, with **Reset**. In the queue
   (from 2.2.26), drag the songs under **Next from …** into any order, or press **Mix up** to shuffle them.
@@ -509,8 +556,8 @@ WebSocket in OBS first). It adds a **Browser Source** for the now-playing
 overlay and an audio source for the music.
 
 For separate music audio, choose a **Stream output** such as CABLE Input
-(VB-CABLE) and capture CABLE Output in OBS. Turn on **Listen on this PC** to
-hear the music too. Use **Test tone** to check routing. Avoid also capturing
+(VB-CABLE), turn on **Send music to OBS** and capture CABLE Output in OBS. Keep
+**Listen on this PC too** on (the default) to hear the music yourself. Use **Test tone** to check routing. Avoid also capturing
 the music through Desktop Audio, or it plays twice on stream.
 [Optional driver guide](OPTIONAL_DRIVERS.md).
 
@@ -519,7 +566,7 @@ Showing a song title doesn't grant permission to broadcast the recording.
 ### Overlay Customization (Unreleased)
 
 The following controls are implemented in the development build and are **not
-in the current 2.2.37 installer**. The existing download still has the basic
+in the current 2.2.38 installer**. The existing download still has the basic
 overlay options in Streaming settings.
 
 Open **Settings → Streaming → Overlay appearance** in the upcoming build:
@@ -545,7 +592,11 @@ Customizing the visual overlay does not change your audio routing or OBS scene.
 
 Settings has a search box. Categories: Playback, Audio, Library, Search &
 Downloads, Lyrics, Appearance (themes, custom colors, motion), Streaming,
-Integrations, Updates and Advanced (Gaming Mode, caches, diagnostics).
+Integrations, Updates and Advanced (background use, caches, diagnostics).
+
+**Rest in the background** (Settings → Advanced, on by default; called Gaming Mode before 2.2.38) hides
+graphics and delays automatic maintenance while QuietPlay is in the background. It is separate from
+**Gaming mode** in the sidebar.
 
 ## Keyboard Shortcuts
 
@@ -565,7 +616,7 @@ Integrations, Updates and Advanced (Gaming Mode, caches, diagnostics).
 | Ctrl+M | Mini player |
 | Ctrl+O / Ctrl+Shift+O | Add files / add a folder |
 | Alt+Left / Alt+Right | Back / forward |
-| Ctrl+Shift+G | Gaming Mode |
+| Ctrl+Shift+G | Gaming mode on, or back to Auto |
 | Ctrl+Alt+Space | Play or pause from any app |
 | Ctrl+Alt+Left / Ctrl+Alt+Right | Previous / next song from any app |
 | Ctrl+Alt+Up / Ctrl+Alt+Down | Volume from any app |
@@ -604,18 +655,18 @@ Backups are retained for the two most recent update transactions.
 The release signature is separate from Windows Authenticode; QuietPlay is still
 not Windows code-signed, and Windows security warnings and blocks still apply.
 
-### Updating to 2.2.37
+### Updating to 2.2.38
 
-Use the update screen above. From **2.2.34 to 2.2.36** the download is about **8.3 MB** (about **25.3 MB** from 2.2.24 to 2.2.33), from **2.2.24 to 2.2.27** about **25.2 MB**,
-and from **2.2.2 to 2.2.23** about **40.4 MB**.
+Use the update screen above. From **2.2.34 to 2.2.37** the download is about **8.3 MB** (about **25.4 MB** from 2.2.24 to 2.2.33), and from **2.2.2 to 2.2.23** about
+**40.6 MB**.
 A bar shows the check, the download, verification and, in the updater window, each file as it is installed. It reuses the unchanged runtime
 files, so no full installer is needed for a healthy installation.
 
 ### First Upgrade From an Older Version
 
-- **2.2.0:** download the official **2.2.37 Windows Setup** and run it over the
+- **2.2.0:** download the official **2.2.38 Windows Setup** and run it over the
   existing installation once. Do not uninstall first. This enables file updates.
-- **2.2.1:** download **QuietPlayUpdater.exe** from the official **2.2.37 release**,
+- **2.2.1:** download **QuietPlayUpdater.exe** from the official **2.2.38 release**,
   run it, choose **Download changed files**, then **Update and restart**. This
   transfers about 40 MB instead of the full setup. Full setup is also available.
 

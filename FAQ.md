@@ -22,7 +22,7 @@ recommended downloads.
 QuietPlay does not include a music collection. Use **Add music** or
 **Add folder** for songs you already have, drag files onto the window, or use
 the search bar for the optional in-app downloader. Only save recordings you have permission to download.
-Added or automatically imported downloads appear in Home. Every Windows user
+Added or automatically imported downloads appear in **Downloaded songs**. Every Windows user
 starts with an independent local library; the installer contains no songs or
 personal listening data.
 
@@ -36,15 +36,15 @@ not turn off Windows security. Code signing is planned.
 ## Windows Protected Your PC
 
 This is usually a **Microsoft Defender SmartScreen** reputation warning.
-QuietPlay 2.2.37 is not Windows code-signed. The warning is a reason to inspect
+QuietPlay 2.2.38 is not Windows code-signed. The warning is a reason to inspect
 the file; it is not proof that the file is safe or malicious.
 
-![Illustrated two-step Windows warning guide for the QuietPlay 2.2.37 installer](assets/windows-security-guide.svg)
+![Illustrated two-step Windows warning guide for the QuietPlay 2.2.38 installer](assets/windows-security-guide.svg)
 
 ### If You See More Info
 
-1. Confirm you intentionally downloaded **QuietPlay-2.2.37-Windows-Setup.exe**
-   from [the official 2.2.37 release](https://github.com/cooperwwwwww/QuietPlay-downloads/releases/tag/v2.2.37).
+1. Confirm you intentionally downloaded **QuietPlay-2.2.38-Windows-Setup.exe**
+   from [the official 2.2.38 release](https://github.com/cooperwwwwww/QuietPlay-downloads/releases/tag/v2.2.38).
    Compare its SHA-256 with **SHA256SUMS.txt** on that release if you want to
    verify the file's identity. A checksum is not a safety guarantee.
 2. Select **More info**, then check the app filename and publisher. This build
@@ -175,7 +175,7 @@ Showing a song title does not grant permission to broadcast the recording.
 ## Can I Customize the OBS Overlay?
 
 The current release has basic overlay options in Streaming settings. A larger
-appearance editor is implemented in development, **not in the 2.2.37 download**:
+appearance editor is implemented in development, **not in the 2.2.38 download**:
 six color pickers, transparency, fonts, artwork placement and sizes, borders,
 visible details, presets, reset and a live preview. It saves locally and does
 not change the audio route or your OBS scene.
@@ -214,8 +214,8 @@ restart** and approve. The official updater downloads a matching changed-file
 package, verifies its signed manifest and hashes, backs up the old files and
 checks startup. Failed or interrupted updates restore the previous app.
 
-**2.2.0** needs one manual 2.2.37 setup to gain this updater. **2.2.1** can instead
-run `QuietPlayUpdater.exe` from the official 2.2.37 release to download about
+**2.2.0** needs one manual 2.2.38 setup to gain this updater. **2.2.1** can instead
+run `QuietPlayUpdater.exe` from the official 2.2.38 release to download about
 40 MB of changed files. No uninstall is needed. New PCs and damaged or unsupported
 installations can use the full setup. Windows security checks remain enabled.
 
@@ -239,7 +239,7 @@ an account. Response times and implementation dates are not guaranteed.
 
 ## Why Is QuietPlay Playing on a Different Device?
 
-Open **Settings → Audio** and set **Output** to **Follow Windows (System default)**. From 2.2.8,
+Open **Settings → Audio** and set **Output device** to **Follow Windows (System default)**. From 2.2.8,
 QuietPlay then plays through whatever device Windows is using and follows it
 when you connect or disconnect headphones, speakers or Bluetooth devices,
 keeping your song and position. If you pick a specific device instead,
@@ -329,6 +329,38 @@ genre fits, adjusted by what you like, play, finish and skip. Sad songs are kept
 out of upbeat moods. Each mood page also lists **5 to 10 of the editors' playlists** that fit your
 taste (from 2.2.18), each with **Save & download**, and suggests **new songs**
 for that mood, favouring artists you already listen to, to preview or download.
+Only the mood is sent to Deezer, never your library. Mood data is saved for
+three days, so mixes keep working offline; with no data yet, genres are used.
+
+## Can QuietPlay Find a Song I Sing or Hum?
+
+Yes, from 2.2.35. Press the waveform button at the right of the search bar.
+
+- **Sing the words:** say or sing a line, or type a few words from the song. If
+  the right song isn't there, **Search Google for these words** (from 2.2.38)
+  opens Google's results in your browser.
+- **Hum the tune:** Google's hum search only works in its phone app, so
+  QuietPlay shows the steps. From 2.2.38, type the name Google gives you into
+  **Song name from Google** and press **Find it**. Without a phone, open **No
+  phone? Hum on this PC in your browser** to use AHA Music, a separate website.
+  To hum a song you own (beta), turn on **Learn the tunes in my library**.
+
+With **Sing the words**, your recording stays on your PC and is never saved.
+Only the words are sent, to Apple's song search, and to Google if you press its
+button. Humming a song you own also stays on your PC. Google and AHA Music work
+outside QuietPlay and receive what you hum to them.
+[Find a song guide](USER_GUIDE.md#find-a-song-by-voice).
+
+## Why Does My Voice Sound Thin in Music Through Mic?
+
+From 2.2.38, **Music through mic** has **Noise suppression**. It turns down
+fans, hum, hiss and typing in your voice, and is on **Normal** unless you change
+it. **Strong** is for loud rooms and can make a quiet voice sound thinner. If
+you sound thin or cut off, choose **Normal** or **Off**. Your music is not
+filtered. The filter runs on your PC and nothing is recorded.
+
+In Discord, set its own Noise Suppression to None, or it filters out the music.
+[Music through mic guide](USER_GUIDE.md#music-through-mic).
 
 ## I'm New. How Does QuietPlay Know What I Like?
 
@@ -342,13 +374,15 @@ with, built from the playlists Deezer's genre editors publish and the most
 popular songs of the artists you picked and artists like them. Each playlist can
 be previewed or saved and downloaded. Songs you already have are left out. Your
 answers stay on your PC; no other listener's data is used.
-Only the mood is sent to Deezer, never your library. Mood data is saved for
-three days, so mixes keep working offline; with no data yet, genres are used.
 
 ## Can Home Recommend Downloads Too?
 
-Yes. Home starts with **Made for you**, with tabs for your local mixes, new
-songs and full 50–60-song recommended playlists, and your songs right below.
+Yes. Home starts with **Shuffle my music** (and **Resume**, when a song is
+paused) next to tiles for your liked songs, playlists and albums. Below are
+rows: **Made for you** has mixes of your music and full 50–60-song recommended
+playlists, and **Recommended for today** has songs you don't have yet. The
+filters **All**, **Made for you**, **Playlists** and **New music** choose which
+rows show. Your full song list is in **Downloaded songs**.
 Click a recommended song to preview it, or use its download button. Open a
 playlist to see all songs and download one song or download and save the full
 mix. Since 2.2.31 Discover is part of Home. Recommendations stay loaded when you switch tabs.

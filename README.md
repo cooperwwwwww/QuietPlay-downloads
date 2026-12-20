@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/quietplay-home.jpg" alt="QuietPlay: Home with Made for you, your songs and the song that's playing" width="100%">
+<img src="assets/quietplay-home.jpg" alt="QuietPlay: Home with Resume, quick tiles, mixes and the song that's playing" width="100%">
 
 # QuietPlay
 
@@ -8,9 +8,9 @@
 
 No account. No subscription. Nothing you play leaves your computer.
 
-<a id="get-quietplay"></a><a href="https://github.com/cooperwwwwww/QuietPlay-downloads/releases/download/v2.2.37/QuietPlay-2.2.37-Windows-Setup.exe"><img src="assets/download-windows.svg" alt="Download QuietPlay 2.2.37 for Windows" width="340"></a>
+<a id="get-quietplay"></a><a href="https://github.com/cooperwwwwww/QuietPlay-downloads/releases/download/v2.2.38/QuietPlay-2.2.38-Windows-Setup.exe"><img src="assets/download-windows.svg" alt="Download QuietPlay 2.2.38 for Windows" width="340"></a>
 
-Version 2.2.37 · [What's new](#new-in-2237) · [Help](FAQ.md) · [Report a problem](https://github.com/cooperwwwwww/QuietPlay-downloads/issues/new?template=bug_report.yml)
+Version 2.2.38 · [What's new](#new-in-2238) · [Help](FAQ.md) · [Report a problem](https://github.com/cooperwwwwww/QuietPlay-downloads/issues/new?template=bug_report.yml)
 
 </div>
 
@@ -18,7 +18,7 @@ Version 2.2.37 · [What's new](#new-in-2237) · [Help](FAQ.md) · [Report a prob
 
 <a id="install-quietplay"></a>
 
-1. **Click the button above.** Your browser downloads `QuietPlay-2.2.37-Windows-Setup.exe`.
+1. **Click the button above.** Your browser downloads `QuietPlay-2.2.38-Windows-Setup.exe`.
 2. **Open the file.** If Windows says *"Windows protected your PC"*, choose **More info**, check the
    file name, then **Run anyway**. This shows up because QuietPlay is new and not code-signed yet;
    [why this happens](#windows-security-notice).
@@ -30,17 +30,19 @@ the app. One click, and your music, playlists and settings stay in place.
 
 ## A look inside
 
-| Your music, mixes and recommendations | Moods made from your library |
+| Your albums, mixes and genres on Home | Moods made from your library |
 | --- | --- |
-| ![Home rows: Because you listen to, with songs by similar artists](assets/quietplay-home-playlists.jpg) | ![The Party mood: your songs that fit, with editors' playlists and new songs](assets/quietplay-mood.jpg) |
-| **More playlists than ever on Home** | **Full playlists you can save and download** |
-| ![Home: playlists with your top artists, for your genres, moods and decades](assets/quietplay-discover.jpg) | ![A 60-song recommended playlist with previews and Download and save](assets/quietplay-playlist.jpg) |
+| ![Home rows: Jump back in, More mixes and Your genres](assets/quietplay-discover.jpg) | ![The Party mood: a mix of your songs that fit](assets/quietplay-mood.jpg) |
+| **Playlists as covers** | **A playlist** |
+| ![The Playlists page with a cover for each playlist](assets/quietplay-playlists.jpg) | ![A playlist with Play, Shuffle, Add songs and its songs](assets/quietplay-playlist.jpg) |
 | **Your listening** | **Search, moods and quick picks** |
-| ![Your listening: time, top songs and top artists](assets/quietplay-stats.jpg) | ![Search page with moods and quick picks](assets/quietplay-search.jpg) |
-| **Artist pages with a bio** | **Charts and new music** |
-| ![An artist page: popular songs, discography and Follow](assets/quietplay-artist.jpg) | ![Charts: New and notable and the Top 50](assets/quietplay-charts.jpg) |
+| ![Your listening: time, top songs and top artists](assets/quietplay-stats.jpg) | ![Search page with moods, new albums and genres](assets/quietplay-search.jpg) |
+| **Artist pages** | **Charts and new music** |
+| ![An artist page: your songs, then popular songs you can download](assets/quietplay-artist.jpg) | ![Charts: New and notable and the Top 50](assets/quietplay-charts.jpg) |
+| **Find a song by singing a line** | **The queue, beside any page** |
+| ![Find a song: sing the words or hum the tune](assets/quietplay-find-song.jpg) | ![The queue in the side panel with the next songs](assets/quietplay-queue.jpg) |
 
-*Screenshots of QuietPlay 2.2.37 with a demo library of well-known songs.*
+*Screenshots of QuietPlay 2.2.38 with a demo library of well-known songs.*
 
 ## What it does
 
@@ -61,16 +63,17 @@ the app. One click, and your music, playlists and settings stay in place.
 
 Only download music you have permission to save.
 
-## New in 2.2.37
+## New in 2.2.38
 
-- **Hum any song:** **Find a song** now points you to the Google app on your phone or AHA Music in your
-  browser, and is more forgiving when you sing or say the words. [How to](USER_GUIDE.md#find-a-song-by-voice)
-- **Fixed: losing your place.** The list carries on after a queued, deleted or damaged song.
-- **Cleaner and quicker:** faster page changes, a tidier layout and less background work.
+- **Noise suppression:** **Music through mic** turns down fans, hiss and typing in your voice. Your music is
+  never filtered. [How to](USER_GUIDE.md#music-through-mic)
+- **Find a song, with Google:** search Google for the words you sang, or type the name Google's phone app found
+  for your humming. [How to](USER_GUIDE.md#find-a-song-by-voice)
+- **A redesigned app:** a clearer sidebar, Home with Resume and Shuffle, playlists as covers, and a tidier player.
 
-### New in 2.2.36
+### New in 2.2.37
 
-- **Lyrics that match the song** and a clearer lyrics view.
+- **Hum any song** with the Google app on your phone or AHA Music, and lists that keep their place.
 
 ### New in 2.2.20
 
@@ -90,14 +93,14 @@ Only download music you have permission to save.
 
 ## Windows security notice
 
-QuietPlay 2.2.37 is not Windows code-signed yet, so Microsoft Defender SmartScreen may show
+QuietPlay 2.2.38 is not Windows code-signed yet, so Microsoft Defender SmartScreen may show
 **Windows protected your PC**. That warning means Windows doesn't recognize the app yet; it doesn't
 say the file is harmful.
 
 ![How to check the Windows warning: More info, check the file name, then Run anyway](assets/windows-security-guide.svg)
 
-1. Make sure you downloaded `QuietPlay-2.2.37-Windows-Setup.exe` from
-   [the official release](https://github.com/cooperwwwwww/QuietPlay-downloads/releases/tag/v2.2.37). You can
+1. Make sure you downloaded `QuietPlay-2.2.38-Windows-Setup.exe` from
+   [the official release](https://github.com/cooperwwwwww/QuietPlay-downloads/releases/tag/v2.2.38). You can
    [compare its checksum](FAQ.md#check-the-downloaded-file).
 2. Choose **More info**, check the file name, then **Run anyway** only if Windows offers it.
 3. If there is no **Run anyway**, or you see Smart App Control or a malware warning, stop and
@@ -112,7 +115,7 @@ replace the app files that changed (usually a few megabytes), are signed and che
 are applied, and restore the previous version if anything goes wrong.
 
 On a version older than 2.2.16? Open **Settings → Updates → Check for updates**. Version 2.2.1 can
-run [QuietPlayUpdater.exe](https://github.com/cooperwwwwww/QuietPlay-downloads/releases/download/v2.2.37/QuietPlayUpdater.exe); version
+run [QuietPlayUpdater.exe](https://github.com/cooperwwwwww/QuietPlay-downloads/releases/download/v2.2.38/QuietPlayUpdater.exe); version
 2.2.0 needs the installer once. [All versions](https://github.com/cooperwwwwww/QuietPlay-downloads/releases)
 
 ## Requirements

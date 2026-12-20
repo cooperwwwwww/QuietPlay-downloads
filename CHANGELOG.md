@@ -2,7 +2,7 @@
 
 ## Unreleased - OBS Customization
 
-These features are not included in 2.2.37.
+These features are not included in 2.2.38.
 
 ### OBS Overlay Appearance
 
@@ -17,6 +17,23 @@ These features are not included in 2.2.37.
 - A sandboxed preview using the actual OBS renderer, even when the overlay
   server is off. Small browser sources scale the complete card instead of
   clipping its text. Existing saved colors and visibility choices are preserved.
+
+## 2.2.38 - Noise Suppression and a New Look
+
+Released December 19, 2026 for Windows 10/11 (64-bit).
+
+- Music through mic: noise suppression (Off, Normal, Strong) for your voice. It turns down fans, hum, hiss and typing,
+  runs on the PC and never filters the music.
+- Find a song: Search Google for these words, a box for the song name Google's phone app found, a message while the
+  microphone opens, better hearing of soft voices, and typed words in scripts such as Hindi and Thai.
+- Redesigned: regrouped sidebar, Home with Resume and Shuffle my music, playlists as covers or a list, Play buttons that
+  stay in reach, and a tidier player bar, Now playing panel, queue, lyrics view, Settings and Your listening.
+- Custom themes keep text readable on the colors you choose. Home opens faster.
+- Fixed: dropping a playlist on another one adding the wrong song; the X in Up next not removing queued songs; Ctrl+J and
+  Reveal in list opening Home; a list restarting after pause and play; playlist descriptions that couldn't be removed;
+  keyboard focus lost after closing menus; an old microphone or cable staying open after picking another.
+- Signed changed-file packages support direct upgrades from 2.2.1 to 2.2.4,
+  2.2.7 to 2.2.9, and 2.2.11 to 2.2.37.
 
 ## 2.2.37 - Hum Any Song
 
